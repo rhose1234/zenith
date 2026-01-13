@@ -31,15 +31,15 @@ export default function Services() {
       cards.forEach((card) => {
         gsap.fromTo(
           card,
-          { autoAlpha: 0, y: 50 },
+          { autoAlpha: 0, y: 10 },
           {
             autoAlpha: 1,
             y: 0,
-            duration: 0.8,
+            duration: 0.2,
             ease: "power3.out",
             scrollTrigger: {
               trigger: card,
-              start: "top 85%",
+              start: "top 100%",
               toggleActions: "play none none none",
             },
           }
@@ -58,10 +58,10 @@ export default function Services() {
     >
       {/* Section Header */}
       <div className="mb-12 text-center">
-        <h2 className="text-4xl md:text-3xl lg:text-6xl font-bold text-center leading-tight text-black">
+        <h2 className="text-2xl md:text-2xl lg:text-5xl font-bold text-center leading-tight text-black">
           Our Care Services
         </h2>
-        <p className="text-black text-md/7 sm:text-base/7 md:text-xl/8">
+        <p className="text-black text-md/7">
           We provide compassionate, professional care tailored to individual
           needs.
         </p>
@@ -79,12 +79,13 @@ export default function Services() {
                 src={service.image}
                 alt={service.description}
                 fill
+                loading="lazy"
                 className="object-cover group-hover:scale-105 transition duration-300"
               />
             </div>
 
             <div className="p-5">
-              <h4 className="text-xl font-bold text-black text-center">
+              <h4 className="text-md md:text-md lg:text-xl font-bold text-black text-center">
                 {service.description}
               </h4>
             </div>

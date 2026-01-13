@@ -113,11 +113,11 @@ export default function Why() {
 
         {/* Content */}
         <div className="order-2 md:order-2">
-          <h2 className="why-header text-4xl md:text-3xl lg:text-6xl font-bold leading-tight my-8 text-black">
+          <h2 className="why-header text-2xl md:text-2xl lg:text-5xl font-bold leading-tight my-8 text-black">
             Why Choose Us
           </h2>
 
-          <p className="why-header text-black text-md/7 sm:text-base/7 md:text-xl/8">
+          <p className="why-header text-black text-base/7">
             Our commitment to quality care is unwavering, and we continuously
             seek to improve our services to meet the evolving needs of those we serve.
           </p>
@@ -134,11 +134,11 @@ export default function Why() {
                     <Icon size={22} className="text-white" />
                   </div>
 
-                  <h4 className="text-xl font-bold text-black mb-2">
+                  <h4 className="text-md font-bold text-black mb-2">
                     {item.title}
                   </h4>
 
-                  <p className="text-md/7 sm:text-base/7 md:text-xl/8 text-black">{item.description}</p>
+                  <p className="text-base/7 text-black">{item.description}</p>
                 </div>
               );
             })}

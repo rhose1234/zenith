@@ -49,12 +49,12 @@ export default function About() {
       className="w-full px-6 md:px-14 lg:px-28"
       id="about"
     >
-      <div className="mx-auto py-14 grid grid-cols-1 md:grid-cols-2 items-center gap-10">
+      <div className="mx-auto py-14 grid grid-cols-1 md:grid-cols-1 lg:grid-cols-2 items-center gap-10">
 
         {/* Image */}
         <div
           ref={imageRef}
-          className="flex justify-center md:justify-end"
+          className=" flex justify-center md:justify-end"
         >
           <Image
             src="https://res.cloudinary.com/dthgvj1n9/image/upload/v1766737049/aboutimage_emjlhb.png"
@@ -71,11 +71,11 @@ export default function About() {
             Who We Are
           </span>
 
-          <h3 className="about-text text-4xl md:text-3xl lg:text-5xl font-bold leading-tight max-w-xl text-black">
+          <h3 className="about-text text-2xl md:text-2xl lg:text-5xl font-bold leading-tight max-w-xl text-black">
             UK-Based Homecare Company
           </h3>
 
-          <p className="about-text text-md/7 sm:text-base/7 md:text-xl/8">
+          <p className="about-text text-black text-base/7">
             Our mission is to enhance the quality of life of individuals with
             care needs through compassionate and personalised care. We believe
             in the core values of Compassion, Integrity, Respect, Quality Care,

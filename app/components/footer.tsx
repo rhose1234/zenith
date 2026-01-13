@@ -1,3 +1,4 @@
+'use client'
 import Image from "next/image";
 import Link from "next/link";
 
@@ -21,7 +22,7 @@ export default function Footer() {
             className="w-18"
             alt="Zenith Care Logo"
           />
-          <p className="text-black text-md/7 sm:text-base/7 md:text-xl/8">
+          <p className="text-black text-md/7 sm:text-md/7 md:text-md/8">
             Enhancing the quality of life of individuals with care needs through
             compassionate and personalised care.
           </p>
@@ -32,7 +33,7 @@ export default function Footer() {
           <h4 className="font-bold text-xl text-black">
             Services
           </h4>
-          <ul className="space-y-2 text-black text-md/7 sm:text-base/7 md:text-xl/8">
+          <ul className="space-y-2 text-black text-md/7 ">
             <li>Medication Support</li>
             <li>Daily Living Tasks</li>
             <li>Dementia Care</li>
@@ -46,7 +47,7 @@ export default function Footer() {
             Contact Us
           </h4>
 
-          <ul className="space-y-3 text-black text-md/7 sm:text-base/7 md:text-xl/8">
+          <ul className="space-y-3 text-black text-md/7 ">
             <li className="flex items-start gap-3">
               <FaMapMarkerAlt className="text-[var(--green)] mt-1 shrink-0" />
               <Link
